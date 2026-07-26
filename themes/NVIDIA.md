@@ -2,13 +2,15 @@
 
 > NVIDIA GPU 及 AI 平台台灣供應鏈
 
-**涵蓋公司數:** 92
+**涵蓋公司數:** 54
 
 **相關主題:** [[CoWoS]] | [[HBM]] | [[AI 伺服器]] | [[台積電]]
 
+**人工排除:** [[1303]] [[2256]] [[2331]] [[2353]] [[2362]] [[2397]] [[2399]] [[2425]] [[2438]] [[2480]] [[3029]] [[3045]] [[3048]] [[3587]] [[3594]] [[3706]] [[3709]] [[4549]] [[4550]] [[5203]] [[5230]] [[5474]] [[5484]] [[6125]] [[6188]] [[6189]] [[6207]] [[6210]] [[6227]] [[6680]] [[6776]] [[6825]] [[6882]] [[6922]] [[7547]] [[7749]] [[8050]] [[8234]]
+
 ---
 
-## 上游 (43)
+## 上游 (34)
 
 - **3163 波若威** (Communication Equipment)
 - **6190 萬泰科** (Communication Equipment)
@@ -16,7 +18,6 @@
 - **3013 晟銘電** (Computer Hardware)
 - **3324 雙鴻** (Computer Hardware)
 - **6117 迎廣** (Computer Hardware)
-- **6188 廣明** (Computer Hardware)
 - **6197 佳必琪** (Computer Hardware)
 - **3665 貿聯-KY** (Electrical Equipment & Parts)
 - **6781 AES-KY** (Electrical Equipment & Parts)
@@ -30,10 +31,7 @@
 - **3605 宏致** (Electronic Components)
 - **3653 健策** (Electronic Components)
 - **3689 湧德** (Electronic Components)
-- **5230 雷笛克光學** (Electronic Components)
 - **6203 海韻電** (Electronic Components)
-- **6207 雷科** (Electronic Components)
-- **6210 慶生** (Electronic Components)
 - **6272 驊陞** (Electronic Components)
 - **6834 天二科技** (Electronic Components)
 - **6862 三集瑞-KY** (Electronic Components)
@@ -43,71 +41,34 @@
 - **2059 川湖** (Furnishings, Fixtures & Appliances)
 - **6584 南俊國際** (Furnishings, Fixtures & Appliances)
 - **2360 致茂** (Scientific & Technical Instruments)
-- **3587 閎康** (Scientific & Technical Instruments)
-- **4549 桓達** (Scientific & Technical Instruments)
 - **3189 景碩** (Semiconductor Equipment & Materials)
 - **6223 旺矽** (Semiconductor Equipment & Materials)
 - **2330 台積電** (Semiconductors)
 - **2449 京元電子** (Semiconductors)
-- **7749 意騰-KY** (Software - Infrastructure)
-- **1303 南亞** (Specialty Chemicals)
 - **3167 大量** (Specialty Industrial Machinery)
-- **6125 廣運** (Specialty Industrial Machinery)
 
-## 中游 (12)
+## 中游 (10)
 
 - **6245 立端** (Communication Equipment)
 - **6715 嘉基** (Communication Equipment)
 - **2356 英業達** (Computer Hardware)
 - **2357 華碩** (Computer Hardware)
-- **2362 藍天** (Computer Hardware)
 - **2376 技嘉** (Computer Hardware)
 - **2377 微星** (Computer Hardware)
 - **2382 廣達** (Computer Hardware)
 - **2465 麗臺** (Computer Hardware)
 - **3231 緯創** (Computer Hardware)
-- **3706 神達** (Computer Hardware)
 - **8210 勤誠** (Computer Hardware)
 
-## 下游 (36)
+## 下游 (10)
 
-- **2256 歐特明** (Auto Parts)
 - **2345 智邦** (Communication Equipment)
 - **2324 仁寶** (Computer Hardware)
-- **2331 精英** (Computer Hardware)
-- **2353 宏碁** (Computer Hardware)
 - **2395 研華** (Computer Hardware)
-- **2397 友通** (Computer Hardware)
-- **2399 映泰** (Computer Hardware)
-- **2425 承啟** (Computer Hardware)
-- **2480 敦陽科** (Computer Hardware)
-- **3029 零壹** (Computer Hardware)
 - **3515 華擎** (Computer Hardware)
-- **3594 磐儀** (Computer Hardware)
 - **3693 營邦** (Computer Hardware)
 - **6414 樺漢** (Computer Hardware)
 - **6669 緯穎** (Computer Hardware)
-- **6680 鑫創電子** (Computer Hardware)
-- **6825 和暢科技** (Computer Hardware)
-- **6922 宸曜** (Computer Hardware)
 - **6933 AMAX-KY** (Computer Hardware)
 - **7711 永擎** (Computer Hardware)
-- **8050 廣積** (Computer Hardware)
-- **8234 新漢** (Computer Hardware)
-- **2438 翔耀** (Electrical Equipment & Parts)
-- **5474 聰泰** (Electronic Components)
-- **3048 益登** (Electronics & Computer Distribution)
-- **3709 鑫聯大投控** (Electronics & Computer Distribution)
-- **6189 豐藝** (Electronics & Computer Distribution)
-- **6227 茂綸** (Electronics & Computer Distribution)
-- **6776 展碁國際** (Electronics & Computer Distribution)
-- **4550 長佳** (Engineering & Construction)
-- **5484 慧友** (Security & Protection Services)
 - **6231 系微** (Software - Application)
-- **6882 甲尚** (Software - Application)
-- **7547 碩網** (Software - Infrastructure)
-- **3045 台灣大** (Specialty Retail)
-
-## 相關公司 (1)
-
-- **5203 訊連** (Software - Application)

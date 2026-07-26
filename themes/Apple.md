@@ -2,15 +2,16 @@
 
 > 蘋果公司台灣供應鏈成員
 
-**涵蓋公司數:** 77
+**涵蓋公司數:** 65
 
 **相關主題:** [[台積電]] | [[鴻海]]
 
+**人工排除:** [[3095]] [[3504]] [[4573]] [[4994]] [[5278]] [[6114]] [[6165]] [[6821]] [[6854]] [[6937]] [[7610]] [[8438]]
+
 ---
 
-## 上游 (64)
+## 上游 (55)
 
-- **8438 昶昕** (Chemicals)
 - **2382 廣達** (Computer Hardware)
 - **2385 群光** (Computer Hardware)
 - **3057 喬鼎** (Computer Hardware)
@@ -20,14 +21,12 @@
 - **4915 致伸** (Consumer Electronics)
 - **3211 順達** (Electrical Equipment & Parts)
 - **3501 維熹** (Electrical Equipment & Parts)
-- **3504 揚明光** (Electrical Equipment & Parts)
 - **2317 鴻海** (Electronic Components)
 - **3008 大立光** (Electronic Components)
 - **3036 文曄** (Electronic Components)
 - **3037 欣興** (Electronic Components)
 - **3042 晶技** (Electronic Components)
 - **3044 健鼎** (Electronic Components)
-- **3095 及成** (Electronic Components)
 - **3149 正達** (Electronic Components)
 - **3217 優群** (Electronic Components)
 - **3305 昇貿** (Electronic Components)
@@ -38,25 +37,20 @@
 - **3673 TPK-KY** (Electronic Components)
 - **3679 新至陞** (Electronic Components)
 - **3714 富采** (Electronic Components)
-- **4573 高明鐵** (Electronic Components)
 - **4935 茂林-KY** (Electronic Components)
 - **4943 康控-KY** (Electronic Components)
 - **4956 光鋐** (Electronic Components)
 - **4958 臻鼎-KY** (Electronic Components)
 - **5457 宣德** (Electronic Components)
-- **6114 久威** (Electronic Components)
 - **6153 嘉聯益** (Electronic Components)
 - **6176 瑞儀** (Electronic Components)
 - **6217 中探針** (Electronic Components)
-- **6854 錼創科技-KY創** (Electronic Components)
 - **8046 南電** (Electronic Components)
-- **4994 傳奇** (Electronic Gaming & Multimedia)
 - **2354 鴻準** (Electronics & Computer Distribution)
 - **1569 濱川** (Metal Fabrication)
 - **3376 新日興** (Metal Fabrication)
 - **5223 安力-KY** (Metal Fabrication)
 - **6859 伯特光** (Metal Fabrication)
-- **7610 聯友金屬-創** (Other Industrial Metals & Mining)
 - **3030 德律** (Scientific & Technical Instruments)
 - **3189 景碩** (Semiconductor Equipment & Materials)
 - **3034 聯詠** (Semiconductors)
@@ -65,7 +59,6 @@
 - **4966 譜瑞-KY** (Semiconductors)
 - **6278 台表科** (Semiconductors)
 - **6488 環球晶** (Semiconductors)
-- **6937 天虹** (Semiconductors)
 - **6146 耕興** (Specialty Business Services)
 - **6585 鼎基** (Specialty Chemicals)
 - **1590 亞德客-KY** (Specialty Industrial Machinery)
@@ -75,19 +68,16 @@
 - **8996 高力** (Specialty Industrial Machinery)
 - **1444 力麗** (Textile Manufacturing)
 
-## 中游 (2)
+## 中游 (1)
 
 - **2367 燿華** (Electronic Components)
-- **6821 聯寶** (Electronic Components)
 
-## 下游 (11)
+## 下游 (9)
 
 - **2414 精技** (Computer Hardware)
-- **6165 浪凡** (Electronic Components)
 - **2347 聯強** (Electronics & Computer Distribution)
 - **2450 神腦** (Electronics & Computer Distribution)
 - **6154 順發** (Electronics & Computer Distribution)
-- **5278 尚凡** (Internet Content & Information)
 - **2430 燦坤** (Specialty Retail)
 - **3045 台灣大** (Specialty Retail)
 - **6281 全國電** (Specialty Retail)
