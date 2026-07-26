@@ -278,6 +278,69 @@ THEME_DEFINITIONS = {
 }
 
 
+INDEX_CATEGORIES = {
+    "先進封裝與測試": [
+        "CoWoS",
+        "HBM",
+        "CPO",
+        "ABF 載板",
+        "FOPLP 面板級封裝",
+        "AI 晶片測試／測試介面",
+    ],
+    "AI / 資料中心": [
+        "AI 伺服器",
+        "資料中心",
+        "NVIDIA",
+        "AI 機櫃液冷",
+        "AI 機櫃高壓直流供電／BBU",
+        "CSP 客製 AI ASIC",
+        "Edge AI Box／企業地端推論",
+    ],
+    "高速運算、網通與記憶體": [
+        "AI 高階 PCB／低損耗 CCL",
+        "800G／1.6T AI 高速網通",
+        "DDR5／Edge AI 記憶體（非 HBM）",
+        "Wi-Fi 7／5G FWA／寬頻升級",
+        "5G",
+        "低軌衛星",
+    ],
+    "光電與化合物半導體": [
+        "矽光子",
+        "VCSEL",
+        "碳化矽",
+        "氮化鎵",
+        "磷化銦",
+    ],
+    "半導體製程、材料與功率元件": [
+        "EUV",
+        "光阻液",
+        "矽晶圓",
+        "MOSFET",
+        "功率半導體",
+    ],
+    "被動元件": ["MLCC", "被動元件"],
+    "電動車與新能源": [
+        "電動車",
+        "Tesla",
+        "強韌電網／重電設備",
+        "表後儲能／BESS／能源管理",
+    ],
+    "Physical AI、國防與資安": [
+        "Physical AI／機器人關節與關鍵零件",
+        "民主供應鏈無人機",
+        "國防自主：軍機／軍艦／C5ISR",
+        "AI 資安／零信任",
+        "AI 智慧眼鏡供應鏈",
+    ],
+    "品牌供應鏈": ["Apple"],
+}
+
+
+def safe_theme_filename(theme_tag: str) -> str:
+    """Return the stable markdown filename stem for a theme tag."""
+    return theme_tag.replace(" ", "_").replace("/", "_")
+
+
 def _split_sections(content: str) -> dict[str, str]:
     """Split report markdown into desc / supply_chain / customers by H2 headings.
 
@@ -519,33 +582,57 @@ def build_index(themes_built):
     lines.append("")
     lines.append("> Auto-generated supply chain maps for thematic investing.")
     lines.append("> Regenerate: `python scripts/build_themes.py`")
+    lines.append(
+        "> Canonical audit: "
+        "[theme_audit_snapshot_2026-07-26.json]"
+        "(../data/theme_audit_snapshot_2026-07-26.json)"
+    )
+    lines.append(
+        "> Re-apply the reviewed source: "
+        "`python3 scripts/apply_theme_audit_snapshot.py <source.json>`"
+    )
     lines.append("")
     lines.append("---")
     lines.append("")
 
-    # Group by category
-    categories = {
-        "先進封裝": ["CoWoS", "HBM", "CPO"],
-        "光電與化合物半導體": ["矽光子", "VCSEL", "碳化矽", "氮化鎵", "磷化銦"],
-        "AI / 資料中心": ["AI 伺服器", "資料中心", "NVIDIA"],
-        "電動車 / 車用": ["電動車", "Tesla"],
-        "通訊": ["5G", "低軌衛星"],
-        "製程與設備": ["EUV"],
-        "材料": ["光阻液", "ABF 載板", "矽晶圓"],
-        "品牌供應鏈": ["Apple", "NVIDIA", "Tesla"],
+    indexed_themes = {
+        theme for themes in INDEX_CATEGORIES.values() for theme in themes
     }
+    unindexed_themes = set(themes_built) - indexed_themes
+    if unindexed_themes:
+        raise ValueError(
+            "published themes missing from INDEX_CATEGORIES: "
+            + ", ".join(sorted(unindexed_themes))
+        )
 
-    for cat_name, tags in categories.items():
+    for cat_name, tags in INDEX_CATEGORIES.items():
         lines.append(f"## {cat_name}")
         lines.append("")
         for tag in tags:
             if tag in themes_built:
                 count = themes_built[tag]
-                safe_name = tag.replace(" ", "_").replace("/", "_")
+                safe_name = safe_theme_filename(tag)
                 lines.append(f"- [{tag}]({safe_name}.md) — {count} 家公司")
         lines.append("")
 
     return "\n".join(lines)
+
+
+def collect_theme_page_counts() -> dict[str, int]:
+    """Read every published page so rebuilding defined themes keeps a full index."""
+    counts = {}
+    for filename in sorted(os.listdir(THEMES_DIR)):
+        if filename == "README.md" or not filename.endswith(".md"):
+            continue
+        filepath = os.path.join(THEMES_DIR, filename)
+        with open(filepath, "r", encoding="utf-8") as f:
+            content = f.read()
+        count_match = re.search(r"^\*\*涵蓋公司數:\*\*\s*(\d+)\s*$", content, re.MULTILINE)
+        if not count_match:
+            raise ValueError(f"{filepath}: missing 涵蓋公司數")
+        theme_tag = filename[:-3].replace("_", " ")
+        counts[theme_tag] = int(count_match.group(1))
+    return counts
 
 
 def main():
@@ -576,7 +663,7 @@ def main():
 
     themes_built = {}
     for tag, defn in themes_to_build.items():
-        safe_name = tag.replace(" ", "_").replace("/", "_")
+        safe_name = safe_theme_filename(tag)
         filepath = os.path.join(THEMES_DIR, f"{safe_name}.md")
         existing_related_line = extract_related_line(filepath)
         manual_by_role, exclude_line = extract_manual_edits(filepath)
@@ -596,7 +683,7 @@ def main():
             print(f"  {tag}: {count} companies -> {safe_name}.md")
 
     # Build index
-    index = build_index(themes_built)
+    index = build_index(collect_theme_page_counts())
     with open(os.path.join(THEMES_DIR, "README.md"), "w", encoding="utf-8") as f:
         f.write(index)
 

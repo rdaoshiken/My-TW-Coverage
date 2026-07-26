@@ -2,33 +2,24 @@
 
 > 特斯拉電動車台灣供應鏈成員
 
-**涵蓋公司數:** 46
+**涵蓋公司數:** 24
 
 **相關主題:** [[電動車]] | [[碳化矽]]
 
+**人工排除:** [[1586]] [[2101]] [[2239]] [[2245]] [[2248]] [[2354]] [[3003]] [[3030]] [[3071]] [[3290]] [[3481]] [[3484]] [[3501]] [[3552]] [[3673]] [[5243]] [[5309]] [[5457]] [[6443]] [[6821]] [[7610]] [[7788]]
+
 ---
 
-## 上游 (46)
+## 上游 (24)
 
 - **1319 東陽** (Auto Parts)
 - **1536 和大** (Auto Parts)
 - **1563 巧新** (Auto Parts)
-- **2101 南港** (Auto Parts)
-- **2239 英利-KY** (Auto Parts)
-- **2245 詠勝昌** (Auto Parts)
-- **2248 華勝-KY** (Auto Parts)
-- **3552 同致** (Auto Parts)
 - **4551 智伸科** (Auto Parts)
 - **4915 致伸** (Consumer Electronics)
 - **1609 大亞** (Electrical Equipment & Parts)
-- **3003 健和興** (Electrical Equipment & Parts)
-- **3071 協禧** (Electrical Equipment & Parts)
 - **3092 鴻碩** (Electrical Equipment & Parts)
-- **3290 東浦** (Electrical Equipment & Parts)
-- **3484 崧騰** (Electrical Equipment & Parts)
-- **3501 維熹** (Electrical Equipment & Parts)
 - **3665 貿聯-KY** (Electrical Equipment & Parts)
-- **7788 松川精密** (Electrical Equipment & Parts)
 - **2355 敬鵬** (Electronic Components)
 - **2492 華新科** (Electronic Components)
 - **3008 大立光** (Electronic Components)
@@ -37,20 +28,9 @@
 - **3042 晶技** (Electronic Components)
 - **3044 健鼎** (Electronic Components)
 - **3357 臺慶科** (Electronic Components)
-- **3481 群創** (Electronic Components)
 - **3624 光頡** (Electronic Components)
-- **3673 TPK-KY** (Electronic Components)
 - **3717 聯嘉投控** (Electronic Components)
-- **5243 乙盛-KY** (Electronic Components)
-- **5457 宣德** (Electronic Components)
-- **6821 聯寶** (Electronic Components)
-- **2354 鴻準** (Electronics & Computer Distribution)
-- **1586 和勤** (Metal Fabrication)
-- **7610 聯友金屬-創** (Other Industrial Metals & Mining)
 - **2360 致茂** (Scientific & Technical Instruments)
-- **3030 德律** (Scientific & Technical Instruments)
-- **5309 系統電** (Scientific & Technical Instruments)
-- **6443 元晶** (Solar)
 - **4721 美琪瑪** (Specialty Chemicals)
 - **4739 康普** (Specialty Chemicals)
 - **4590 富田-創** (Specialty Industrial Machinery)
